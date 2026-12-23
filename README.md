@@ -42,7 +42,7 @@ MainExpenseTracker/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/karim17-xd/MainExpenseTracker.git
+git clone https://github.com/karim17-xd/ExpenseTrackerManger.git
 cd MainExpenseTracker
 ```
 
